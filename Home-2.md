@@ -1,1 +1,1 @@
-![Diagramma VI](https://trello.com/1/cards/61333ca2055f9e34ce30590c/attachments/615abc64dad2885f76ab2b2f/previews/615abc64dad2885f76ab2b3d/download/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0_%D0%92%D0%98.png)
+![Diagramma VI](https://drive.google.com/file/d/1woLircfVuW-R83mNFpvpmiovYR2k5g-_/view?usp=sharing)
