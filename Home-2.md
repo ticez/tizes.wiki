@@ -1,1 +1,1 @@
-![Diagramma VI](https://drive.google.com/file/d/1woLircfVuW-R83mNFpvpmiovYR2k5g-_/view?usp=sharing)
+![Diagramma VI](https://github.com/ticez/tizes/blob/main/12.png?raw=true)
